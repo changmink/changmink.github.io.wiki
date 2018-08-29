@@ -17,15 +17,16 @@ _ Terminated
 부모 프로세스 보다 먼저 종료된 자식 프로세스. 부모 프로세스가 `wait()`을 통해 종료 상태를 회수해 주어야한다. 그렇지 않으면 자원 낭비가 된다.
 ### 고아 프로세스
 부모 프로세스가 먼저 종료된 자식 프로세스. 고아 프로세스가 종료하면 init 프로세스가 `wait()`를 호출한다. 
+
 ## 쓰레드
-경량의 프로세스. 스택을 제외한 자원을 공유
+경량의 프로세스. Thread에는 Code, Heap, Stack, data영역이 있는데 스택을 제외한 영역을 공유한다.
 ## 스케줄링
 ### 선점형
  
 ### 비선점형
 ## 스케줄링 알고리즘
 1. First Come First Serve
-2. Shortest job first: 짧은 시간우선
+2. Shortest Job First: 짧은 시간우선
 3. Round Robin : time slice를 정해서 그만큼 수행하고 자원을 넘김 
 4. Prority : 우선순위가 높은 것을 먼전 수행   
 
